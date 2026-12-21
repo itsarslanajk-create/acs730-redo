@@ -18,3 +18,5 @@ credentials
 # Ansible / Packer working files
 *.retry
 packer_cache/
+
+#All secrets are already listed in gitignore
