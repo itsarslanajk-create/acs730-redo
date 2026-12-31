@@ -1,0 +1,15 @@
+enabled
+● acs730-web.service - ACS730 Lab 2 demo web application
+     Loaded: loaded (/etc/systemd/system/acs730-web.service; enabled; preset: disabled)
+     Active: active (running) since Thu 2026-12-31 05:57:14 UTC; 6min ago
+   Main PID: 1885 (python3)
+      Tasks: 1 (limit: 1060)
+     Memory: 9.8M
+        CPU: 155ms
+     CGroup: /system.slice/acs730-web.service
+             └─1885 /usr/bin/python3 -m http.server 80 --directory /opt/acs730-web
+
+Dec 31 05:57:14 ip-172-31-20-238.ec2.internal systemd[1]: Starting acs730-web.service - ACS730 Lab 2 demo web application...
+Dec 31 05:57:14 ip-172-31-20-238.ec2.internal systemd[1]: Started acs730-web.service - ACS730 Lab 2 demo web application.
+Dec 31 05:58:29 ip-172-31-20-238.ec2.internal python3[1885]: 100.27.219.71 - - [31/Dec/2026 05:58:29] "GET / HTTP/1.1" 200 -
+Dec 31 05:59:26 ip-172-31-20-238.ec2.internal python3[1885]: 147.185.133.90 - - [31/Dec/2026 05:59:26] "GET / HTTP/1.0" 200 -
